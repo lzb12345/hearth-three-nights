@@ -1,0 +1,277 @@
+{
+  "name": "室内设计师 · 四向行走",
+  "image": "室内设计师_四向行走.png",
+  "width": 64,
+  "height": 96,
+  "cellWidth": 16,
+  "cellHeight": 24,
+  "anchor": {
+    "x": 8,
+    "y": 22
+  },
+  "directions": [
+    "up",
+    "right",
+    "down",
+    "left"
+  ],
+  "frameDurationMs": 140,
+  "frames": [
+    {
+      "name": "up_0",
+      "direction": "up",
+      "frame": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "up_1",
+      "direction": "up",
+      "frame": 1,
+      "rect": {
+        "x": 16,
+        "y": 0,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "up_2",
+      "direction": "up",
+      "frame": 2,
+      "rect": {
+        "x": 32,
+        "y": 0,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "up_3",
+      "direction": "up",
+      "frame": 3,
+      "rect": {
+        "x": 48,
+        "y": 0,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "right_0",
+      "direction": "right",
+      "frame": 0,
+      "rect": {
+        "x": 0,
+        "y": 24,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "right_1",
+      "direction": "right",
+      "frame": 1,
+      "rect": {
+        "x": 16,
+        "y": 24,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "right_2",
+      "direction": "right",
+      "frame": 2,
+      "rect": {
+        "x": 32,
+        "y": 24,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "right_3",
+      "direction": "right",
+      "frame": 3,
+      "rect": {
+        "x": 48,
+        "y": 24,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "down_0",
+      "direction": "down",
+      "frame": 0,
+      "rect": {
+        "x": 0,
+        "y": 48,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "down_1",
+      "direction": "down",
+      "frame": 1,
+      "rect": {
+        "x": 16,
+        "y": 48,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "down_2",
+      "direction": "down",
+      "frame": 2,
+      "rect": {
+        "x": 32,
+        "y": 48,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "down_3",
+      "direction": "down",
+      "frame": 3,
+      "rect": {
+        "x": 48,
+        "y": 48,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "left_0",
+      "direction": "left",
+      "frame": 0,
+      "rect": {
+        "x": 0,
+        "y": 72,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "left_1",
+      "direction": "left",
+      "frame": 1,
+      "rect": {
+        "x": 16,
+        "y": 72,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "left_2",
+      "direction": "left",
+      "frame": 2,
+      "rect": {
+        "x": 32,
+        "y": 72,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    },
+    {
+      "name": "left_3",
+      "direction": "left",
+      "frame": 3,
+      "rect": {
+        "x": 48,
+        "y": 72,
+        "w": 16,
+        "h": 24
+      },
+      "anchor": {
+        "x": 8,
+        "y": 22
+      },
+      "durationMs": 140
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+site/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+site/play/index.html -diff linguist-generated=true
+*.png binary
+*.gif binary

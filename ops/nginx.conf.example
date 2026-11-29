@@ -1,0 +1,35 @@
+# Install as /etc/nginx/sites-available/hearth on the Alibaba Cloud ECS.
+# Enable only after confirming applicable public-access requirements.
+server {
+    listen 80;
+    server_name play.yibinai.cn;
+
+    return 308 https://play.yibinai.cn$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name play.yibinai.cn;
+
+    ssl_certificate     /etc/nginx/tls/hearth/fullchain.pem;
+    ssl_certificate_key /etc/nginx/tls/hearth/privkey.key;
+    ssl_protocols TLSv1.2 TLSv1.3;
+
+    root /var/www/hearth/current;
+    index index.html;
+    charset utf-8;
+    gzip on;
+    gzip_vary on;
+    gzip_types text/css application/javascript application/json;
+
+    add_header Cache-Control "no-cache" always;
+    add_header X-Content-Type-Options "nosniff" always;
+
+    location = /play {
+        return 308 /play/$is_args$args;
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

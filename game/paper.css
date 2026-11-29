@@ -1,0 +1,27 @@
+.scene-screen .room-exit-signs [data-room-exit]{pointer-events:auto;cursor:pointer}
+#game-stage[data-panel]:not([data-panel=""]) .room-exit-signs [data-room-exit],
+#game-stage[data-mode=place] .room-exit-signs [data-room-exit]{pointer-events:none}
+.scene-screen .room-exit-signs [data-way]{color:#fff1b9;border-color:#f4cb78;box-shadow:0 0 0 1px #7b5635,0 2px #503d32}
+.scene-screen .room-exit-signs [data-way]::before{content:"◆";font-size:.65em;margin-right:3px;color:#ffcd71}
+.map-spread{display:flex;align-items:center;justify-content:center;gap:12px;min-height:0}
+.map-leaf{display:block;image-rendering:pixelated;width:min(42%,212px);height:auto;cursor:crosshair;background:#d1b894;border:2px solid #715941}
+.map-legend{min-width:0;max-width:52%;font-size:.91em;line-height:1.45}
+.map-legend select,.save-code{max-width:100%;color:#412f25;border:2px solid #876d50;background:#fcf1d1;font:inherit}
+.map-legend select{padding:5px}.map-route{color:#65482f;font-weight:bold}
+.sketch-desk{display:flex;align-items:center;justify-content:center;gap:12px}
+.sketch-grid{width:min(51%,176px);height:auto;image-rendering:pixelated;touch-action:none;cursor:crosshair;border:2px solid #70573c}
+.paint-tins{display:grid;grid-template-columns:repeat(2,28px);gap:6px}
+.paint-swatch{width:28px;height:26px;padding:0;border:2px solid #66513e;color:#463a2c;font:inherit}
+.paint-swatch[aria-pressed=true]{outline:2px solid #3d6a58;outline-offset:1px}
+.save-code{box-sizing:border-box;width:100%;resize:vertical;max-height:110px;font-size:13px;padding:5px;user-select:text}
+@media(max-height:480px){.map-leaf,.sketch-grid{max-height:134px;width:auto;max-width:46%}.paint-tins{grid-template-columns:repeat(4,24px)}.paint-swatch{width:24px;height:24px}}
+@media (max-width:540px) and (orientation:portrait){
+  .map-spread{flex-direction:column;gap:6px}
+  .map-leaf{width:min(84%,255px)}
+  .map-legend{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;align-items:center;text-align:left;max-width:none;width:100%}
+  .map-legend p{margin:0}
+  .map-legend select{max-width:112px;min-height:35px}
+  .map-legend .map-route{grid-column:1/-1}
+  .paint-tins{grid-template-columns:repeat(2,34px);gap:6px}
+  .paint-swatch{width:34px;height:33px}
+}

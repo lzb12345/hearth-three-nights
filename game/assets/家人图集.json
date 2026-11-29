@@ -1,0 +1,225 @@
+{
+  "家人对话肖像": {
+    "file": "家人对话肖像.png",
+    "cell": [
+      48,
+      48
+    ],
+    "rows": [
+      "grandma",
+      "lan",
+      "man"
+    ],
+    "columns": [
+      "neutral",
+      "smile"
+    ],
+    "anchor": null,
+    "frames": [
+      {
+        "id": "grandma",
+        "frame": 0,
+        "rect": [
+          0,
+          0,
+          48,
+          48
+        ]
+      },
+      {
+        "id": "grandma",
+        "frame": 1,
+        "rect": [
+          48,
+          0,
+          48,
+          48
+        ]
+      },
+      {
+        "id": "lan",
+        "frame": 0,
+        "rect": [
+          0,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "id": "lan",
+        "frame": 1,
+        "rect": [
+          48,
+          48,
+          48,
+          48
+        ]
+      },
+      {
+        "id": "man",
+        "frame": 0,
+        "rect": [
+          0,
+          96,
+          48,
+          48
+        ]
+      },
+      {
+        "id": "man",
+        "frame": 1,
+        "rect": [
+          48,
+          96,
+          48,
+          48
+        ]
+      }
+    ]
+  },
+  "家人站姿与微动": {
+    "file": "家人站姿与微动.png",
+    "cell": [
+      24,
+      32
+    ],
+    "rows": [
+      "grandma",
+      "lan",
+      "man"
+    ],
+    "columns": [
+      "idle",
+      "greet",
+      "breathe",
+      "blink"
+    ],
+    "anchor": [
+      12,
+      30
+    ],
+    "frames": [
+      {
+        "id": "grandma",
+        "frame": 0,
+        "rect": [
+          0,
+          0,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "grandma",
+        "frame": 1,
+        "rect": [
+          24,
+          0,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "grandma",
+        "frame": 2,
+        "rect": [
+          48,
+          0,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "grandma",
+        "frame": 3,
+        "rect": [
+          72,
+          0,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "lan",
+        "frame": 0,
+        "rect": [
+          0,
+          32,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "lan",
+        "frame": 1,
+        "rect": [
+          24,
+          32,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "lan",
+        "frame": 2,
+        "rect": [
+          48,
+          32,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "lan",
+        "frame": 3,
+        "rect": [
+          72,
+          32,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "man",
+        "frame": 0,
+        "rect": [
+          0,
+          64,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "man",
+        "frame": 1,
+        "rect": [
+          24,
+          64,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "man",
+        "frame": 2,
+        "rect": [
+          48,
+          64,
+          24,
+          32
+        ]
+      },
+      {
+        "id": "man",
+        "frame": 3,
+        "rect": [
+          72,
+          64,
+          24,
+          32
+        ]
+      }
+    ]
+  }
+}
