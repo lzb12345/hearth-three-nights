@@ -42,12 +42,16 @@ GitHub Actions 在推送到 main、提交拉取请求或手动触发时运行验
 
 ## 静态托管与域名
 
-在 EdgeOne Makers 的直接上传项目中使用 `hearth-three-nights-site.zip`。首次配置时，在项目中添加 `play.yibinai.cn`，在阿里云 DNS 为主机记录 `play` 填写项目提供的实际 CNAME 目标。等待校验通过后，在项目中申请免费 HTTPS 证书。后续更新内容可使用现有域名和证书。创建项目和更新部署的界面见 [EdgeOne Makers 直接上传文档](https://pages.edgeone.ai/zh/document/direct-upload)。
+正式站使用 EdgeOne Makers 项目 `hearth-three-nights`，生产环境绑定 `play.yibinai.cn`，代码仓库为 [lzb12345/hearth-three-nights](https://github.com/lzb12345/hearth-three-nights)。阿里云 DNS 保留 `play` 的 CNAME 记录，目标为 EdgeOne 提供的 `play.yibinai.cn.pages.dnsoe8.com`。
+
+EdgeOne 项目已启用 GitHub 集成与生产自动部署，生产分支为 `main`。当前构建配置为仓库根目录 `.`、构建命令 `python3 build.py`、构建输出目录 `site`。每次提交合并到 `main` 后，EdgeOne 会在生产环境构建并更新正式站。生产环境的自动部署开关在 EdgeOne 项目设置中保持开启。
 
 ## 后续同步
 
-1. 从 main 新建功能分支，在 `game/` 修改玩法与美术，或直接在 `site/` 修改官网页面、帮助和展示素材。
-2. 运行 `python build.py`、`python build.py --check` 和上方 Node.js 测试。把源码与重建的游戏页一并提交，开拉取请求，审核后合并到 main。
-3. 下载该次 main 构建的 Actions 产物，解开 GitHub 的外层 ZIP。将内层 `hearth-three-nights-site.zip` 的 SHA-256 与 `hearth-three-nights-site.zip.sha256` 比对。Windows 可运行 `Get-FileHash hearth-three-nights-site.zip -Algorithm SHA256`。
-4. 在 EdgeOne Makers 的同一个项目选择“构建部署 → 新建部署”，上传经校验的网站 ZIP。可先选“预览环境”测试，确认后再用同一个 ZIP 更新“生产环境”。直接上传项目由此步骤发布更新，GitHub Actions 负责构建和验证。
-5. 用 HTTPS 访问 `https://play.yibinai.cn/`、`/play/` 与 `/help/`。核对游戏版本，分别在桌面和手机开局、走动并刷新接续。
+1. 从 `main` 新建功能分支，在 `game/` 修改玩法与美术，或直接在 `site/` 修改官网页面、帮助和展示素材。
+2. 本地运行 `python build.py`、`python build.py --check` 和上方 Node.js 测试，确认源码与 `site/play/index.html` 一致后提交并创建拉取请求。
+3. 拉取请求合并到 `main` 后，GitHub Actions 会继续执行验证、打包和校验。EdgeOne GitHub 集成会自动使用 `main` 构建 `site/` 并发布到生产环境。
+4. 在 EdgeOne Makers 的“构建部署”中查看本次构建状态与提交号。只有构建成功后，正式站才会切换到新版本。
+5. 用 HTTPS 访问 `https://play.yibinai.cn/`、`/play/` 与 `/help/`，核对版本标题，分别在桌面和手机开局、走动并刷新接续。
+
+如果需要人工回滚，在 EdgeOne 的构建部署记录中选择上一条成功的生产部署重新发布。GitHub Actions 仍会保留每次 `main` 构建产物，便于离线校验。
